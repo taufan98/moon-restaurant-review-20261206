@@ -10,10 +10,10 @@ reviewer had just eaten there — to `/output/entry.txt`:
 
 > Earthrise through the dome earns four stars, but the regolith risotto
 > crunches like gravel, the waiter floated off mid-order, and at $4,000 a
-> head plus an oxygen surcharge I'd still rebook — nowhere else serves
-> silence this well.
+> head plus an oxygen surcharge I'd still rebook — nowhere else on Earth
+> serves silence this well.
 
-229 characters, exactly one sentence: a verdict (four stars), a complaint
+238 characters, exactly one sentence: a verdict (four stars), a complaint
 (the risotto, the waiter, the bill), a recommendation (I'd still rebook),
 the atmosphere (Earthrise through the dome, the silence), and the bill
 ($4,000 a head plus an oxygen surcharge).
@@ -21,8 +21,8 @@ the atmosphere (Earthrise through the dome, the silence), and the bill
 ## How it works
 
 `main.py` (Python 3.13, no dependencies, no network) writes the fixed
-sentence to `/output/entry.txt` and asserts the gate before writing: 1–240
-characters, exactly one sentence.
+sentence to `/output/entry.txt` and validates the gate before writing
+(`validate()`: 1–240 characters, exactly one sentence ending in a period).
 
 ## Run
 
